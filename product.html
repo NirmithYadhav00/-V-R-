@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details — ÑÁVÉRÁ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ÑÁVÉRÁ</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="men.html">Men</a></li>
+                  <li><a href="women.html">Women</a></li>
+                <li><a href="shop.html">Shop All</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#">Search</a>
+                <a href="cart.html">Cart</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="product-detail" style="margin-top: 100px;">
+        <div class="product-layout">
+            <div class="product-images">
+                <img src="1.avif" alt="Linen Blazer Main" class="product-main-image">
+                <img src="1.avif" alt="Linen Blazer Detail" class="product-main-image">
+            </div>
+            
+            <div class="product-details">
+                <h1 class="product-detail-title">Linen Blazer</h1>
+                <p class="product-detail-price">$425.00</p>
+                <p class="product-description">
+                    Impeccably tailored blazer crafted from premium European linen. Features a relaxed silhouette with refined details including notched lapels, patch pockets, and natural horn buttons. Perfect for layering across seasons.
+                </p>
+                
+                <div class="size-selector">
+                    <label class="size-label">Select Size</label>
+                    <div class="size-options">
+                        <button class="size-option">XS</button>
+                        <button class="size-option">S</button>
+                        <button class="size-option">M</button>
+                        <button class="size-option">L</button>
+                        <button class="size-option">XL</button>
+                    </div>
+                </div>
+                
+                <button class="add-to-cart">Add to Cart</button>
+                
+                <div class="product-accordion">
+                    <div class="accordion-item">
+                        <h4 class="accordion-title">Description</h4>
+                        <div class="accordion-content">
+                            Expertly woven from 100% European linen, this blazer embodies understated luxury. The natural fiber offers exceptional breathability while maintaining structure. Each piece is carefully constructed with attention to traditional tailoring techniques.
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h4 class="accordion-title">Details</h4>
+                        <div class="accordion-content">
+                            100% Linen<br>
+                            Notched lapels<br>
+                            Two front patch pockets<br>
+                            Natural horn buttons<br>
+                            Half-lined<br>
+                            Made in Portugal
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h4 class="accordion-title">Shipping & Returns</h4>
+                        <div class="accordion-content">
+                            Free standard shipping on orders over $200. Express shipping available at checkout. Returns accepted within 30 days of purchase. Items must be unworn with original tags attached.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">Customer Service</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Stores</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Policies</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Newsletter</h4>
+                <p style="font-size: 14px; color: var(--color-grey); margin-bottom: 15px;">
+                    Subscribe to receive updates on new arrivals and exclusive offers.
+                </p>
+                <input type="email" placeholder="Enter your email" class="newsletter-input">
+                <div style="margin-top: 30px;">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            © 2026 ATELIER. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Size selector functionality
+        document.querySelectorAll('.size-option').forEach(button => {
+            button.addEventListener('click', function() {
+                document.querySelectorAll('.size-option').forEach(btn => btn.classList.remove('selected'));
+                this.classList.add('selected');
+            });
+        });
+
+        // Accordion functionality
+        document.querySelectorAll('.accordion-item').forEach(item => {
+            const title = item.querySelector('.accordion-title');
+            const content = item.querySelector('.accordion-content');
+            
+            title.addEventListener('click', function() {
+                const isActive = item.classList.contains('active');
+                
+                // Close all accordions
+                document.querySelectorAll('.accordion-item').forEach(i => {
+                    i.classList.remove('active');
+                });
+                
+                // Open clicked accordion if it wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

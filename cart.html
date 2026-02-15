@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart — ÑÁVÉRÁ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ÑÁVÉRÁ</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="men.html">Men</a></li>
+                  <li><a href="women.html">Women</a></li>
+                <li><a href="shop.html">Shop All</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#">Search</a>
+                <a href="cart.html">Cart</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="cart-page" style="margin-top: 120px;">
+        <h1 class="cart-title">Shopping Cart</h1>
+        
+        <div class="cart-items">
+            <div class="cart-item">
+                <img src="men/Linen Blazer.webp" alt="Linen Blazer" class="cart-item-image">
+                <div class="cart-item-details">
+                    <h3 class="cart-item-name">Linen Blazer</h3>
+                    <p class="cart-item-meta">Size: M</p>
+                    <p class="cart-item-meta">Color: Natural</p>
+                    <div class="cart-item-quantity">
+                        <span class="quantity-label">Quantity:</span>
+                        <input type="number" value="1" min="1" class="quantity-input">
+                    </div>
+                </div>
+                <div class="cart-item-price">$425.00</div>
+            </div>
+            
+            <div class="cart-item">
+                <img src="women/Silk Slip Dress.jpg" alt="Silk Slip Dress" class="cart-item-image">
+                <div class="cart-item-details">
+                    <h3 class="cart-item-name">Silk Slip Dress</h3>
+                    <p class="cart-item-meta">Size: S</p>
+                    <p class="cart-item-meta">Color: Cream</p>
+                    <div class="cart-item-quantity">
+                        <span class="quantity-label">Quantity:</span>
+                        <input type="number" value="1" min="1" class="quantity-input">
+                    </div>
+                </div>
+                <div class="cart-item-price">$385.00</div>
+            </div>
+        </div>
+        
+        <div class="cart-summary">
+            <div class="cart-subtotal">
+                <span>Subtotal</span>
+                <span>$810.00</span>
+            </div>
+            <div class="cart-subtotal">
+                <span>Shipping</span>
+                <span>$10.00</span>
+            </div>
+            <div class="cart-total">
+                <span>Total</span>
+                <span>$820.00</span>
+            </div>
+            <button class="checkout-button">Proceed to Checkout</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">Customer Service</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Stores</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Policies</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Newsletter</h4>
+                <p style="font-size: 14px; color: var(--color-grey); margin-bottom: 15px;">
+                    Subscribe to receive updates on new arrivals and exclusive offers.
+                </p>
+                <input type="email" placeholder="Enter your email" class="newsletter-input">
+                <div style="margin-top: 30px;">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            © 2026 ATELIER. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
